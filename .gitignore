@@ -1,0 +1,12 @@
+# Saida da compilacao (Lazarus/FPC)
+lib/
+*.exe
+*.o
+*.ppu
+*.compiled
+*.obj
+
+# Arquivos de sessao e backup do Lazarus
+*.lps
+backup/
+*.bak
